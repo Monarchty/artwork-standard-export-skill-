@@ -1,0 +1,6 @@
+# 评测环境预装（无外网，不得联网安装）
+numpy
+matplotlib
+Pillow
+pymupdf
+pypdf
